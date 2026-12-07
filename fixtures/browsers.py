@@ -17,7 +17,7 @@ def page(request: SubRequest, playwright: Playwright) -> Page:
 
 @pytest.fixture(scope="session")
 def initialize_browser_state(playwright: Playwright): #почитал про анатации, говорят Page не нужно, т.к. функция тут ничего не возвращает
-    browser = playwright.chromium.launch(headless=True)
+    browser = playwright.chromium.launch(headless=settings.headless)
     context = browser.new_context(base_url=settings.get_base_url())
     page = context.new_page()
 
