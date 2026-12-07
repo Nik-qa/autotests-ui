@@ -12,7 +12,7 @@ on: # Указываем, когда будет запускаться данн�
 
 jobs:
   run-tests:
-    runs-on: ubuntu-24.04  #Указываем, что тесты будут запускаться на последней версии Ubuntu
+    runs-on: ubuntu-latest  #Указываем, что тесты будут запускаться на последней версии Ubuntu
 
     permissions:
       contents: write
