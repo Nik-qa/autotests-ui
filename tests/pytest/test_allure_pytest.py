@@ -2,7 +2,7 @@ import allure
 
 @allure.step("Opening browser")
 def open_browser():
-    with allure.step("Get browser"):
+    with allure.step("Get browser "):
         ...
 
     with allure.step("Start browser"):
