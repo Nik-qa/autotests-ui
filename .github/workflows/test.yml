@@ -7,7 +7,6 @@ on: # Указываем, когда будет запускаться данн�
   pull_request:
     branches:
       - main  # Запускать workflow, когда будет сделан pull request в ветку main
-
   workflow_dispatch:
 
 jobs:
