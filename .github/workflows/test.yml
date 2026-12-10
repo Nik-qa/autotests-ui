@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-24.04 #Указываем, что тесты будут запускаться на последней версии Ubuntu
 
     permissions:
-      contents: write
+    contents: write
 
     steps:
       - name: Check out repository # 1. Шаг, который будет клонировать ваш репозиторий на машину GitHub Actions
@@ -34,6 +34,24 @@ jobs:
       - name: Run Playwright tests with pytest and generate Allure results # 4. Шаг для запуска тестов с использованием pytest и генерации отчётов Allure. Запускаем тесты, отмеченные как "regression", генерируем результаты для Allure
         run: |
           pytest -m regression --alluredir=allure-results --numprocesses 2
+
+      - name: Upload Allure results
+        uses: actions/upload-artifact@v7
+        with:
+          name: allure-results
+          path: allure-results
+
+  publish-report:
+    needs: job_1
+    runs-on: ubuntu-24.04 #Указываем, что тесты будут запускаться на последней версии Ubuntu
+    permissions:
+    contents: write
+    steps:
+      - name: Download Allure results
+        uses: actions/download-artifact@v5
+        with:
+          name: my-artifact
+          path: allure-results
 
       - name: Get Allure history  # 5. Шаг для получения истории отчётов Allure, если она существует
         uses: actions/checkout@v4  # Опять клонируем репозиторий, чтобы получить историю отчётов
@@ -57,3 +75,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}  # Токен для аутентификации на GitHub
           publish_branch: gh-pages  # Указываем, что отчёт будет опубликован в ветке gh-pages
           publish_dir: allure-history  # Указываем папку, которая будет опубликована на GitHub Pages
+
+
+
+
