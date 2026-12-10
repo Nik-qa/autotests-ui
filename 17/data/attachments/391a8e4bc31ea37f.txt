@@ -1,0 +1,25 @@
+2026-12-10 19:26:42,853 | BASE_PAGE | INFO | Opening the url "AppRoute.REGISTRATION"
+2026-12-10 19:26:43,939 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-email-input" at index "0"
+2026-12-10 19:26:43,939 | INPUT | INFO | Fill input 'Email input to value 'user.name@gmail.com''
+2026-12-10 19:26:43,977 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-username-input" at index "0"
+2026-12-10 19:26:43,977 | INPUT | INFO | Fill input 'Username input to value 'username''
+2026-12-10 19:26:44,006 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-password-input" at index "0"
+2026-12-10 19:26:44,006 | INPUT | INFO | Fill input 'Passwor input to value 'password''
+2026-12-10 19:26:44,031 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-email-input" at index "0"
+2026-12-10 19:26:44,032 | BASE_ELEMENT | INFO | Checking that input "Email input" is visible
+2026-12-10 19:26:44,042 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-email-input" at index "0"
+2026-12-10 19:26:44,042 | INPUT | INFO | Checking that input 'Email input' has a value 'user.name@gmail.com''
+2026-12-10 19:26:44,048 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-username-input" at index "0"
+2026-12-10 19:26:44,048 | BASE_ELEMENT | INFO | Checking that input "Username input" is visible
+2026-12-10 19:26:44,054 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-username-input" at index "0"
+2026-12-10 19:26:44,055 | INPUT | INFO | Checking that input 'Username input' has a value 'username''
+2026-12-10 19:26:44,062 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-password-input" at index "0"
+2026-12-10 19:26:44,062 | BASE_ELEMENT | INFO | Checking that input "Passwor input" is visible
+2026-12-10 19:26:44,068 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-password-input" at index "0"
+2026-12-10 19:26:44,068 | INPUT | INFO | Checking that input 'Passwor input' has a value 'password''
+2026-12-10 19:26:44,074 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-page-registration-button" at index "0"
+2026-12-10 19:26:44,074 | BASE_ELEMENT | INFO | Clicking button "Login button"
+2026-12-10 19:26:44,133 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-toolbar-title-text" at index "0"
+2026-12-10 19:26:44,133 | BASE_ELEMENT | INFO | Checking that text "Dashboard title" is visible
+2026-12-10 19:26:44,259 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-toolbar-title-text" at index "0"
+2026-12-10 19:26:44,259 | BASE_ELEMENT | INFO | Checking that text "Dashboard title" has text "Dashboard"

@@ -1,0 +1,7 @@
+2026-12-10 19:26:38,077 | BASE_PAGE | INFO | Opening the url "AppRoute.LOGIN"
+2026-12-10 19:26:39,381 | BASE_ELEMENT | INFO | Getting locator with "data-testid=login-form-email-input" at index "0"
+2026-12-10 19:26:39,381 | INPUT | INFO | Fill input 'Email Input to value 'user.name@gmail.com''
+2026-12-10 19:26:39,426 | BASE_ELEMENT | INFO | Getting locator with "data-testid=login-form-password-input" at index "0"
+2026-12-10 19:26:39,426 | INPUT | INFO | Fill input 'Password Input to value 'password''
+2026-12-10 19:26:39,484 | BASE_ELEMENT | INFO | Getting locator with "data-testid=login-page-login-button" at index "0"
+2026-12-10 19:26:39,484 | BASE_ELEMENT | INFO | Clicking button "Login"

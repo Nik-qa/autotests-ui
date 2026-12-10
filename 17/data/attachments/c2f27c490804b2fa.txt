@@ -1,0 +1,11 @@
+2026-12-10 19:26:38,079 | BASE_PAGE | INFO | Opening the url "AppRoute.LOGIN"
+2026-12-10 19:26:39,380 | BASE_ELEMENT | INFO | Getting locator with "data-testid=login-form-email-input" at index "0"
+2026-12-10 19:26:39,380 | INPUT | INFO | Fill input 'Email Input to value 'user.name@gmail.com''
+2026-12-10 19:26:39,425 | BASE_ELEMENT | INFO | Getting locator with "data-testid=login-form-password-input" at index "0"
+2026-12-10 19:26:39,426 | INPUT | INFO | Fill input 'Password Input to value '  ''
+2026-12-10 19:26:39,469 | BASE_ELEMENT | INFO | Getting locator with "data-testid=login-page-login-button" at index "0"
+2026-12-10 19:26:39,469 | BASE_ELEMENT | INFO | Clicking button "Login"
+2026-12-10 19:26:39,560 | BASE_ELEMENT | INFO | Getting locator with "data-testid=login-page-wrong-email-or-password-alert" at index "0"
+2026-12-10 19:26:39,560 | BASE_ELEMENT | INFO | Checking that text "Wrong Email or Password" is visible
+2026-12-10 19:26:39,575 | BASE_ELEMENT | INFO | Getting locator with "data-testid=login-page-wrong-email-or-password-alert" at index "0"
+2026-12-10 19:26:39,575 | BASE_ELEMENT | INFO | Checking that text "Wrong Email or Password" has text "Wrong email or password"
