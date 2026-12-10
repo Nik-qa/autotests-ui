@@ -1,0 +1,61 @@
+2026-12-10 17:06:37,968 | BASE_PAGE | INFO | Opening the url "AppRoute.DASHBOARD"
+2026-12-10 17:06:38,968 | BASE_ELEMENT | INFO | Getting locator with "data-testid=navigation-navbar-app-title-text" at index "0"
+2026-12-10 17:06:38,968 | BASE_ELEMENT | INFO | Checking that text "App Title" is visible
+2026-12-10 17:06:39,031 | BASE_ELEMENT | INFO | Getting locator with "data-testid=navigation-navbar-app-title-text" at index "0"
+2026-12-10 17:06:39,031 | BASE_ELEMENT | INFO | Checking that text "App Title" has text "UI Course"
+2026-12-10 17:06:39,064 | BASE_ELEMENT | INFO | Getting locator with "data-testid=navigation-navbar-welcome-title-text" at index "0"
+2026-12-10 17:06:39,065 | BASE_ELEMENT | INFO | Checking that text "Welcome Title" is visible
+2026-12-10 17:06:39,076 | BASE_ELEMENT | INFO | Getting locator with "data-testid=navigation-navbar-welcome-title-text" at index "0"
+2026-12-10 17:06:39,076 | BASE_ELEMENT | INFO | Checking that text "Welcome Title" has text "Welcome, username!"
+2026-12-10 17:06:39,086 | BASE_ELEMENT | INFO | Getting locator with "data-testid=logout-drawer-list-item-icon" at index "0"
+2026-12-10 17:06:39,086 | BASE_ELEMENT | INFO | Checking that base element "Sidebar icon" is visible
+2026-12-10 17:06:39,095 | BASE_ELEMENT | INFO | Getting locator with "data-testid=logout-drawer-list-item-title-text" at index "0"
+2026-12-10 17:06:39,095 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" is visible
+2026-12-10 17:06:39,104 | BASE_ELEMENT | INFO | Getting locator with "data-testid=logout-drawer-list-item-title-text" at index "0"
+2026-12-10 17:06:39,104 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" has text "Logout"
+2026-12-10 17:06:39,115 | BASE_ELEMENT | INFO | Getting locator with "data-testid=logout-drawer-list-item-button" at index "0"
+2026-12-10 17:06:39,115 | BASE_ELEMENT | INFO | Checking that button "Sidebar button" is visible
+2026-12-10 17:06:39,124 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-drawer-list-item-icon" at index "0"
+2026-12-10 17:06:39,124 | BASE_ELEMENT | INFO | Checking that base element "Sidebar icon" is visible
+2026-12-10 17:06:39,135 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-drawer-list-item-title-text" at index "0"
+2026-12-10 17:06:39,135 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" is visible
+2026-12-10 17:06:39,142 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-drawer-list-item-title-text" at index "0"
+2026-12-10 17:06:39,142 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" has text "Courses"
+2026-12-10 17:06:39,152 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-drawer-list-item-button" at index "0"
+2026-12-10 17:06:39,153 | BASE_ELEMENT | INFO | Checking that button "Sidebar button" is visible
+2026-12-10 17:06:39,160 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-drawer-list-item-icon" at index "0"
+2026-12-10 17:06:39,160 | BASE_ELEMENT | INFO | Checking that base element "Sidebar icon" is visible
+2026-12-10 17:06:39,169 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-drawer-list-item-title-text" at index "0"
+2026-12-10 17:06:39,169 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" is visible
+2026-12-10 17:06:39,175 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-drawer-list-item-title-text" at index "0"
+2026-12-10 17:06:39,175 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" has text "Dashboard"
+2026-12-10 17:06:39,184 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-drawer-list-item-button" at index "0"
+2026-12-10 17:06:39,184 | BASE_ELEMENT | INFO | Checking that button "Sidebar button" is visible
+2026-12-10 17:06:39,191 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-toolbar-title-text" at index "0"
+2026-12-10 17:06:39,191 | BASE_ELEMENT | INFO | Checking that text "Dashboard title" is visible
+2026-12-10 17:06:39,197 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-toolbar-title-text" at index "0"
+2026-12-10 17:06:39,197 | BASE_ELEMENT | INFO | Checking that text "Dashboard title" has text "Dashboard"
+2026-12-10 17:06:39,203 | BASE_ELEMENT | INFO | Getting locator with "data-testid=scores-widget-title-text" at index "0"
+2026-12-10 17:06:39,203 | BASE_ELEMENT | INFO | Checking that text "Title" is visible
+2026-12-10 17:06:39,208 | BASE_ELEMENT | INFO | Getting locator with "data-testid=scores-widget-title-text" at index "0"
+2026-12-10 17:06:39,209 | BASE_ELEMENT | INFO | Checking that text "Title" has text "Scores"
+2026-12-10 17:06:39,215 | BASE_ELEMENT | INFO | Getting locator with "data-testid=scores-scatter-chart" at index "0"
+2026-12-10 17:06:39,215 | BASE_ELEMENT | INFO | Checking that base element "Chart" is visible
+2026-12-10 17:06:39,221 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-widget-title-text" at index "0"
+2026-12-10 17:06:39,222 | BASE_ELEMENT | INFO | Checking that text "Title" is visible
+2026-12-10 17:06:39,227 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-widget-title-text" at index "0"
+2026-12-10 17:06:39,228 | BASE_ELEMENT | INFO | Checking that text "Title" has text "Courses"
+2026-12-10 17:06:39,233 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-pie-chart" at index "0"
+2026-12-10 17:06:39,233 | BASE_ELEMENT | INFO | Checking that base element "Chart" is visible
+2026-12-10 17:06:39,239 | BASE_ELEMENT | INFO | Getting locator with "data-testid=students-widget-title-text" at index "0"
+2026-12-10 17:06:39,239 | BASE_ELEMENT | INFO | Checking that text "Title" is visible
+2026-12-10 17:06:39,245 | BASE_ELEMENT | INFO | Getting locator with "data-testid=students-widget-title-text" at index "0"
+2026-12-10 17:06:39,245 | BASE_ELEMENT | INFO | Checking that text "Title" has text "Students"
+2026-12-10 17:06:39,250 | BASE_ELEMENT | INFO | Getting locator with "data-testid=students-bar-chart" at index "0"
+2026-12-10 17:06:39,250 | BASE_ELEMENT | INFO | Checking that base element "Chart" is visible
+2026-12-10 17:06:39,256 | BASE_ELEMENT | INFO | Getting locator with "data-testid=activities-widget-title-text" at index "0"
+2026-12-10 17:06:39,256 | BASE_ELEMENT | INFO | Checking that text "Title" is visible
+2026-12-10 17:06:39,262 | BASE_ELEMENT | INFO | Getting locator with "data-testid=activities-widget-title-text" at index "0"
+2026-12-10 17:06:39,262 | BASE_ELEMENT | INFO | Checking that text "Title" has text "Activities"
+2026-12-10 17:06:39,268 | BASE_ELEMENT | INFO | Getting locator with "data-testid=activities-line-chart" at index "0"
+2026-12-10 17:06:39,268 | BASE_ELEMENT | INFO | Checking that base element "Chart" is visible
