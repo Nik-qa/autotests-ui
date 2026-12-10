@@ -49,7 +49,7 @@ jobs:
       - name: Download Allure results
         uses: actions/download-artifact@v5
         with:
-          name: my-artifact
+          name: allure-results
           path: allure-results
 
       - name: Get Allure history  # 5. Шаг для получения истории отчётов Allure, если она существует
