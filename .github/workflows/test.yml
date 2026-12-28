@@ -52,12 +52,14 @@ jobs:
           key: coverage-history-${{ github.run_id }}
 
       - name: Upload Coverage results
+        if: always()
         uses: actions/upload-artifact@v7
         with:
           name: coverage-report
           path: coverage.html
 
       - name: Upload Allure results
+        if: always()
         uses: actions/upload-artifact@v7
         with:
           name: allure-results
@@ -65,6 +67,7 @@ jobs:
 
   publish-report:
     needs: run-tests
+    if: always()
     runs-on: ubuntu-24.04 #Указываем, что тесты будут запускаться на последней версии Ubuntu
 
     permissions:
