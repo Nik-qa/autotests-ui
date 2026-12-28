@@ -23,6 +23,8 @@ class TestData(BaseModel):
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
+        extra="allow", #разрешает доп.настройки из .env, не только те которые указали здесь в классе Setting
+
         env_file='.env',  # если несколькко, то можно написать .env.dev или .enc.stable, .env.testing и т.д.
         env_file_encoding='utf-8',
         env_nested_delimiter='.'

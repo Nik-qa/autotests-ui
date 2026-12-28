@@ -14,3 +14,9 @@ allure-report
 *.json
 videos
 tracing
+
+# coverage
+coverage.json
+coverage-results
+coverage-report.json
+coverage-history.json
