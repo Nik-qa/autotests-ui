@@ -1,0 +1,16 @@
+2026-12-28 12:14:22,166 | BASE_PAGE | INFO | Opening the url "AppRoute.LOGIN"
+2026-12-28 12:14:23,161 | BASE_ELEMENT | INFO | Getting locator with "data-testid=login-page-registration-link" at index "0"
+2026-12-28 12:14:23,161 | BASE_ELEMENT | INFO | Clicking link "Registration"
+2026-12-28 12:14:23,214 | BASE_PAGE | INFO | Checking that current url matches pattern ".*/#/auth/registration"
+2026-12-28 12:14:23,219 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-email-input" at index "0"
+2026-12-28 12:14:23,219 | BASE_ELEMENT | INFO | Checking that input "Email input" is visible
+2026-12-28 12:14:23,234 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-email-input" at index "0"
+2026-12-28 12:14:23,234 | INPUT | INFO | Checking that input 'Email input' has a value '''
+2026-12-28 12:14:23,247 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-username-input" at index "0"
+2026-12-28 12:14:23,247 | BASE_ELEMENT | INFO | Checking that input "Username input" is visible
+2026-12-28 12:14:23,253 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-username-input" at index "0"
+2026-12-28 12:14:23,253 | INPUT | INFO | Checking that input 'Username input' has a value '''
+2026-12-28 12:14:23,258 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-password-input" at index "0"
+2026-12-28 12:14:23,258 | BASE_ELEMENT | INFO | Checking that input "Passwor input" is visible
+2026-12-28 12:14:23,263 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-password-input" at index "0"
+2026-12-28 12:14:23,263 | INPUT | INFO | Checking that input 'Passwor input' has a value '''

@@ -1,0 +1,100 @@
+2026-12-28 12:14:25,159 | BASE_PAGE | INFO | Opening the url "AppRoute.REGISTRATION"
+2026-12-28 12:14:26,007 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-email-input" at index "0"
+2026-12-28 12:14:26,008 | INPUT | INFO | Fill input 'Email input to value 'user.name@gmail.com''
+2026-12-28 12:14:26,035 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-username-input" at index "0"
+2026-12-28 12:14:26,035 | INPUT | INFO | Fill input 'Username input to value 'username''
+2026-12-28 12:14:26,046 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-password-input" at index "0"
+2026-12-28 12:14:26,046 | INPUT | INFO | Fill input 'Passwor input to value 'password''
+2026-12-28 12:14:26,055 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-page-registration-button" at index "0"
+2026-12-28 12:14:26,055 | BASE_ELEMENT | INFO | Clicking button "Login button"
+2026-12-28 12:14:28,349 | BASE_PAGE | INFO | Opening the url "AppRoute.CREATE_COURSE"
+2026-12-28 12:14:29,266 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-toolbar-title-text" at index "0"
+2026-12-28 12:14:29,266 | BASE_ELEMENT | INFO | Checking that text "Title" is visible
+2026-12-28 12:14:29,283 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-toolbar-title-text" at index "0"
+2026-12-28 12:14:29,283 | BASE_ELEMENT | INFO | Checking that text "Title" has text "Create course"
+2026-12-28 12:14:29,287 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-toolbar-title-text" at index "0"
+2026-12-28 12:14:29,287 | BASE_ELEMENT | INFO | Checking that text "Title" is visible
+2026-12-28 12:14:29,291 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-toolbar-create-course-button" at index "0"
+2026-12-28 12:14:29,291 | BUTTON | INFO | Checking that button "Create button" is disabled
+2026-12-28 12:14:29,296 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-title-input" at index "0"
+2026-12-28 12:14:29,296 | BASE_ELEMENT | INFO | Checking that input "Title input" is visible
+2026-12-28 12:14:29,300 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-title-input" at index "0"
+2026-12-28 12:14:29,300 | INPUT | INFO | Checking that input 'Title input' has a value '''
+2026-12-28 12:14:29,304 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-estimated-time-input" at index "0"
+2026-12-28 12:14:29,304 | BASE_ELEMENT | INFO | Checking that input "Estimated input" is visible
+2026-12-28 12:14:29,308 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-estimated-time-input" at index "0"
+2026-12-28 12:14:29,308 | INPUT | INFO | Checking that input 'Estimated input' has a value '''
+2026-12-28 12:14:29,311 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-description-input" at index "0"
+2026-12-28 12:14:29,311 | BASE_ELEMENT | INFO | Checking that textarea "Textarea" is visible
+2026-12-28 12:14:29,316 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-description-input" at index "0"
+2026-12-28 12:14:29,316 | TEXTAREA | INFO | Checking that textarea "Textarea" has a value ""
+2026-12-28 12:14:29,320 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-max-score-input" at index "0"
+2026-12-28 12:14:29,320 | BASE_ELEMENT | INFO | Checking that input "Max score input" is visible
+2026-12-28 12:14:29,338 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-max-score-input" at index "0"
+2026-12-28 12:14:29,338 | INPUT | INFO | Checking that input 'Max score input' has a value '0''
+2026-12-28 12:14:29,347 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-min-score-input" at index "0"
+2026-12-28 12:14:29,347 | BASE_ELEMENT | INFO | Checking that input "Min score input" is visible
+2026-12-28 12:14:29,351 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-min-score-input" at index "0"
+2026-12-28 12:14:29,352 | INPUT | INFO | Checking that input 'Min score input' has a value '0''
+2026-12-28 12:14:29,356 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercises-box-toolbar-title-text" at index "0"
+2026-12-28 12:14:29,356 | BASE_ELEMENT | INFO | Checking that text "Title" is visible
+2026-12-28 12:14:29,359 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercises-box-toolbar-title-text" at index "0"
+2026-12-28 12:14:29,360 | BASE_ELEMENT | INFO | Checking that text "Title" has text "Exercises"
+2026-12-28 12:14:29,363 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercises-box-toolbar-create-exercise-button" at index "0"
+2026-12-28 12:14:29,363 | BASE_ELEMENT | INFO | Checking that button "Button" is visible
+2026-12-28 12:14:29,367 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercises-empty-view-icon" at index "0"
+2026-12-28 12:14:29,367 | BASE_ELEMENT | INFO | Checking that base element "Empty view icon" is visible
+2026-12-28 12:14:29,370 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercises-empty-view-title-text" at index "0"
+2026-12-28 12:14:29,370 | BASE_ELEMENT | INFO | Checking that text "Empty view title" is visible
+2026-12-28 12:14:29,373 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercises-empty-view-title-text" at index "0"
+2026-12-28 12:14:29,373 | BASE_ELEMENT | INFO | Checking that text "Empty view title" has text "There is no exercises"
+2026-12-28 12:14:29,377 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercises-empty-view-description-text" at index "0"
+2026-12-28 12:14:29,377 | BASE_ELEMENT | INFO | Checking that text "Empty view description" is visible
+2026-12-28 12:14:29,380 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercises-empty-view-description-text" at index "0"
+2026-12-28 12:14:29,380 | BASE_ELEMENT | INFO | Checking that text "Empty view description" has text "Click on "Create exercise" button to create new exercise"
+2026-12-28 12:14:29,385 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercises-box-toolbar-create-exercise-button" at index "0"
+2026-12-28 12:14:29,385 | BASE_ELEMENT | INFO | Clicking button "Button"
+2026-12-28 12:14:29,422 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercise-0-box-toolbar-subtitle-text" at index "0"
+2026-12-28 12:14:29,422 | BASE_ELEMENT | INFO | Checking that text "Exercise Subtitle" is visible
+2026-12-28 12:14:29,428 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercise-0-box-toolbar-subtitle-text" at index "0"
+2026-12-28 12:14:29,428 | BASE_ELEMENT | INFO | Checking that text "Exercise Subtitle" has text "#1 Exercise"
+2026-12-28 12:14:29,433 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercise-form-title-0-input" at index "0"
+2026-12-28 12:14:29,433 | BASE_ELEMENT | INFO | Checking that input "Title" is visible
+2026-12-28 12:14:29,446 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercise-form-title-0-input" at index "0"
+2026-12-28 12:14:29,446 | INPUT | INFO | Checking that input 'Title' has a value 'Exercise title''
+2026-12-28 12:14:29,453 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercise-form-description-0-input" at index "0"
+2026-12-28 12:14:29,454 | BASE_ELEMENT | INFO | Checking that input "Description" is visible
+2026-12-28 12:14:29,460 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-exercise-form-description-0-input" at index "0"
+2026-12-28 12:14:29,460 | INPUT | INFO | Checking that input 'Description' has a value 'Exercise description''
+2026-12-28 12:14:29,467 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-preview-image-upload-widget-input" at index "0"
+2026-12-28 12:14:29,467 | FILE_INPUT | INFO | Set file "testdata/files/image.png" to the file input "Upload input"
+2026-12-28 12:14:29,478 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-title-input" at index "0"
+2026-12-28 12:14:29,478 | INPUT | INFO | Fill input 'Title input to value 'Playwright''
+2026-12-28 12:14:29,597 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-estimated-time-input" at index "0"
+2026-12-28 12:14:29,597 | INPUT | INFO | Fill input 'Estimated input to value '2 weeks''
+2026-12-28 12:14:29,635 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-description-input" at index "0"
+2026-12-28 12:14:29,635 | TEXTAREA | INFO | Fill textarea "Textarea" to value "Playwright"
+2026-12-28 12:14:29,674 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-max-score-input" at index "0"
+2026-12-28 12:14:29,674 | INPUT | INFO | Fill input 'Max score input to value '100''
+2026-12-28 12:14:29,704 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-form-min-score-input" at index "0"
+2026-12-28 12:14:29,704 | INPUT | INFO | Fill input 'Min score input to value '10''
+2026-12-28 12:14:29,736 | BASE_ELEMENT | INFO | Getting locator with "data-testid=create-course-toolbar-create-course-button" at index "0"
+2026-12-28 12:14:29,736 | BASE_ELEMENT | INFO | Clicking button "Create button"
+2026-12-28 12:14:29,788 | BASE_ELEMENT | INFO | Getting locator with "data-testid=course-preview-image" at index "0"
+2026-12-28 12:14:29,788 | BASE_ELEMENT | INFO | Checking that base element "Preview" is visible
+2026-12-28 12:14:29,871 | BASE_ELEMENT | INFO | Getting locator with "data-testid=course-widget-title-text" at index "0"
+2026-12-28 12:14:29,871 | BASE_ELEMENT | INFO | Checking that text "Title" is visible
+2026-12-28 12:14:29,877 | BASE_ELEMENT | INFO | Getting locator with "data-testid=course-widget-title-text" at index "0"
+2026-12-28 12:14:29,877 | BASE_ELEMENT | INFO | Checking that text "Title" has text "Playwright"
+2026-12-28 12:14:29,881 | BASE_ELEMENT | INFO | Getting locator with "data-testid=course-max-score-info-row-view-text" at index "0"
+2026-12-28 12:14:29,881 | BASE_ELEMENT | INFO | Checking that text "Max score" is visible
+2026-12-28 12:14:29,885 | BASE_ELEMENT | INFO | Getting locator with "data-testid=course-max-score-info-row-view-text" at index "0"
+2026-12-28 12:14:29,885 | BASE_ELEMENT | INFO | Checking that text "Max score" has text "Max score: 100"
+2026-12-28 12:14:29,889 | BASE_ELEMENT | INFO | Getting locator with "data-testid=course-min-score-info-row-view-text" at index "0"
+2026-12-28 12:14:29,889 | BASE_ELEMENT | INFO | Checking that text "Min score" is visible
+2026-12-28 12:14:29,894 | BASE_ELEMENT | INFO | Getting locator with "data-testid=course-min-score-info-row-view-text" at index "0"
+2026-12-28 12:14:29,894 | BASE_ELEMENT | INFO | Checking that text "Min score" has text "Min score: 10"
+2026-12-28 12:14:29,898 | BASE_ELEMENT | INFO | Getting locator with "data-testid=course-estimated-time-info-row-view-text" at index "0"
+2026-12-28 12:14:29,898 | BASE_ELEMENT | INFO | Checking that text "Estimated time" is visible
+2026-12-28 12:14:29,901 | BASE_ELEMENT | INFO | Getting locator with "data-testid=course-estimated-time-info-row-view-text" at index "0"
+2026-12-28 12:14:29,901 | BASE_ELEMENT | INFO | Checking that text "Estimated time" has text "Estimated time: 2 weeks"

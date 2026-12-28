@@ -1,0 +1,58 @@
+2026-12-28 12:14:26,812 | BASE_PAGE | INFO | Opening the url "AppRoute.REGISTRATION"
+2026-12-28 12:14:28,040 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-email-input" at index "0"
+2026-12-28 12:14:28,041 | INPUT | INFO | Fill input 'Email input to value 'user.name@gmail.com''
+2026-12-28 12:14:28,068 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-username-input" at index "0"
+2026-12-28 12:14:28,068 | INPUT | INFO | Fill input 'Username input to value 'username''
+2026-12-28 12:14:28,078 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-form-password-input" at index "0"
+2026-12-28 12:14:28,078 | INPUT | INFO | Fill input 'Passwor input to value 'password''
+2026-12-28 12:14:28,086 | BASE_ELEMENT | INFO | Getting locator with "data-testid=registration-page-registration-button" at index "0"
+2026-12-28 12:14:28,086 | BASE_ELEMENT | INFO | Clicking button "Login button"
+2026-12-28 12:14:30,400 | BASE_PAGE | INFO | Opening the url "AppRoute.COURSES"
+2026-12-28 12:14:31,403 | BASE_ELEMENT | INFO | Getting locator with "data-testid=navigation-navbar-app-title-text" at index "0"
+2026-12-28 12:14:31,403 | BASE_ELEMENT | INFO | Checking that text "App Title" is visible
+2026-12-28 12:14:31,433 | BASE_ELEMENT | INFO | Getting locator with "data-testid=navigation-navbar-app-title-text" at index "0"
+2026-12-28 12:14:31,433 | BASE_ELEMENT | INFO | Checking that text "App Title" has text "UI Course"
+2026-12-28 12:14:31,443 | BASE_ELEMENT | INFO | Getting locator with "data-testid=navigation-navbar-welcome-title-text" at index "0"
+2026-12-28 12:14:31,443 | BASE_ELEMENT | INFO | Checking that text "Welcome Title" is visible
+2026-12-28 12:14:31,451 | BASE_ELEMENT | INFO | Getting locator with "data-testid=navigation-navbar-welcome-title-text" at index "0"
+2026-12-28 12:14:31,451 | BASE_ELEMENT | INFO | Checking that text "Welcome Title" has text "Welcome, username!"
+2026-12-28 12:14:31,457 | BASE_ELEMENT | INFO | Getting locator with "data-testid=logout-drawer-list-item-icon" at index "0"
+2026-12-28 12:14:31,457 | BASE_ELEMENT | INFO | Checking that base element "Sidebar icon" is visible
+2026-12-28 12:14:31,464 | BASE_ELEMENT | INFO | Getting locator with "data-testid=logout-drawer-list-item-title-text" at index "0"
+2026-12-28 12:14:31,464 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" is visible
+2026-12-28 12:14:31,470 | BASE_ELEMENT | INFO | Getting locator with "data-testid=logout-drawer-list-item-title-text" at index "0"
+2026-12-28 12:14:31,470 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" has text "Logout"
+2026-12-28 12:14:31,477 | BASE_ELEMENT | INFO | Getting locator with "data-testid=logout-drawer-list-item-button" at index "0"
+2026-12-28 12:14:31,477 | BASE_ELEMENT | INFO | Checking that button "Sidebar button" is visible
+2026-12-28 12:14:31,489 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-drawer-list-item-icon" at index "0"
+2026-12-28 12:14:31,489 | BASE_ELEMENT | INFO | Checking that base element "Sidebar icon" is visible
+2026-12-28 12:14:31,496 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-drawer-list-item-title-text" at index "0"
+2026-12-28 12:14:31,496 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" is visible
+2026-12-28 12:14:31,500 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-drawer-list-item-title-text" at index "0"
+2026-12-28 12:14:31,500 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" has text "Courses"
+2026-12-28 12:14:31,508 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-drawer-list-item-button" at index "0"
+2026-12-28 12:14:31,508 | BASE_ELEMENT | INFO | Checking that button "Sidebar button" is visible
+2026-12-28 12:14:31,518 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-drawer-list-item-icon" at index "0"
+2026-12-28 12:14:31,518 | BASE_ELEMENT | INFO | Checking that base element "Sidebar icon" is visible
+2026-12-28 12:14:31,526 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-drawer-list-item-title-text" at index "0"
+2026-12-28 12:14:31,526 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" is visible
+2026-12-28 12:14:31,533 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-drawer-list-item-title-text" at index "0"
+2026-12-28 12:14:31,533 | BASE_ELEMENT | INFO | Checking that text "Sidebar title" has text "Dashboard"
+2026-12-28 12:14:31,542 | BASE_ELEMENT | INFO | Getting locator with "data-testid=dashboard-drawer-list-item-button" at index "0"
+2026-12-28 12:14:31,542 | BASE_ELEMENT | INFO | Checking that button "Sidebar button" is visible
+2026-12-28 12:14:31,548 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-list-toolbar-title-text" at index "0"
+2026-12-28 12:14:31,549 | BASE_ELEMENT | INFO | Checking that text "Title" is visible
+2026-12-28 12:14:31,557 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-list-toolbar-create-course-button" at index "0"
+2026-12-28 12:14:31,557 | BASE_ELEMENT | INFO | Checking that button "Button" is visible
+2026-12-28 12:14:31,565 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-list-toolbar-title-text" at index "0"
+2026-12-28 12:14:31,565 | BASE_ELEMENT | INFO | Checking that text "Title" has text "Courses"
+2026-12-28 12:14:31,570 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-list-empty-view-icon" at index "0"
+2026-12-28 12:14:31,571 | BASE_ELEMENT | INFO | Checking that base element "Empty view icon" is visible
+2026-12-28 12:14:31,575 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-list-empty-view-title-text" at index "0"
+2026-12-28 12:14:31,575 | BASE_ELEMENT | INFO | Checking that text "Empty view title" is visible
+2026-12-28 12:14:31,580 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-list-empty-view-title-text" at index "0"
+2026-12-28 12:14:31,580 | BASE_ELEMENT | INFO | Checking that text "Empty view title" has text "There is no results"
+2026-12-28 12:14:31,584 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-list-empty-view-description-text" at index "0"
+2026-12-28 12:14:31,584 | BASE_ELEMENT | INFO | Checking that text "Empty view description" is visible
+2026-12-28 12:14:31,592 | BASE_ELEMENT | INFO | Getting locator with "data-testid=courses-list-empty-view-description-text" at index "0"
+2026-12-28 12:14:31,592 | BASE_ELEMENT | INFO | Checking that text "Empty view description" has text "Results from the load test pipeline will be displayed here"
